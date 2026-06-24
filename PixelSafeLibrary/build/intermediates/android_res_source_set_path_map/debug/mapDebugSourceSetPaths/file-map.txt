@@ -1,9 +1,0 @@
-com.classy.steganoshield-pngs-0 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/generated/res/pngs/debug
-com.classy.steganoshield-updated_navigation_xml-1 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/generated/updated_navigation_xml/debug
-com.classy.steganoshield-mergeDebugResources-2 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
-com.classy.steganoshield-mergeDebugResources-3 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
-com.classy.steganoshield-debug-4 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/intermediates/merged_res/debug/mergeDebugResources
-com.classy.steganoshield-debug-5 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/build/intermediates/packaged_res/debug/packageDebugResources
-com.classy.steganoshield-debug-6 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/src/debug/res
-com.classy.steganoshield-main-7 /Users/adirdavidov/AndroidStudioProjects/hm2/steganoshield/src/main/res
-gradleHome-0 /Users/adirdavidov/.gradle
