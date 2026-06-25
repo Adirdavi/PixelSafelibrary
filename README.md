@@ -8,6 +8,12 @@
 An advanced, lightweight Android library that allows developers to securely encrypt text payloads using **AES-256-CBC** and hide them invisibly within image pixels using **LSB (Least Significant Bit) Steganography**.
 
 Includes a built-in interactive custom Canvas view (`EntropyCompareView`) to visually inspect and compare the original and encoded images with an "Entropy Heatmap".
+---
+## Video For Example
+
+
+https://github.com/user-attachments/assets/e4eaaaf7-6268-43a1-8f0f-0dff5a61262f
+
 
 ---
 
